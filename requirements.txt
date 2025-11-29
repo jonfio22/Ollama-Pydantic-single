@@ -1,0 +1,21 @@
+# Core Framework
+pydantic-ai[openai]==0.0.14
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Ollama Integration (OpenAI-compatible)
+openai==1.59.5
+
+# Tools Dependencies
+duckduckgo-search==7.1.0
+aiofiles==24.1.0
+aiosqlite==0.20.0
+
+# Settings
+python-dotenv==1.0.1
+pydantic-settings==2.7.0
+httpx==0.28.1
+
+# Development
+pytest==8.3.4
+pytest-asyncio==0.24.0
